@@ -1,0 +1,3 @@
+AI Disclosure
+
+ChatGPT was used as a learning and guidance tool throughout this activity. It helped me understand how to operate DOE Workbench, navigate its different sections, interpret the results, and understand concepts such as factor effects, model selection, ANOVA, and diagnostic tests. It also provided explanations and guidance when checking calculations and identifying possible errors in the analysis. The purpose of using AI was to improve my understanding of Design of Experiments (DOE) and learn how to use the software more effectively. I reviewed the information, checked the results against the DOE Workbench output, and used the guidance to support my own learning and completion of the activity.
